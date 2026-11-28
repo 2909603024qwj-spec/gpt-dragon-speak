@@ -1,0 +1,16 @@
+{
+  "name": "gpt-dragon-speak",
+  "displayName": "GPT Dragon Speak (龙语)",
+  "version": "1.0.0",
+  "description": "Distilled linguistic style skill for authentic modern GPT-ese / dragon-speak: defensive legalistic hedging, minimal counterexamples, bilateral ping-pong hedges, and recursive meta-patches across L1–L3 intensity tiers.",
+  "author": {
+    "name": "silisle",
+    "url": "https://github.com/2909603024qwj-spec"
+  },
+  "repository": "https://github.com/2909603024qwj-spec/gpt-dragon-speak",
+  "suggestedPrompts": [
+    "开 L2 龙语评价一下：凌晨两点睡上午十点起算健康吗",
+    "开 L3 龙语回复我：灭霸的爸爸叫灭建国",
+    "把这句话改写成纯血 L3 龙语：今天什么都没干但好累"
+  ]
+}
